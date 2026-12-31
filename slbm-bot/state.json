@@ -1,5 +1,8 @@
 {
-  "active_opportunities": [],
-  "last_checked_ist": "2026-12-30T17:06:32+05:30",
+  "active_opportunities": [
+    "X2:LODHA",
+    "X2:SYRMA"
+  ],
+  "last_checked_ist": "2026-12-31T17:06:31+05:30",
   "threshold_percent": 3.0
 }
